@@ -2,7 +2,7 @@ Welcome to the My Profiles wiki!
 
 # Name
 
-The project is called "My Profiles" and the main instance of the project is located at http://myprofiles.net/ Because of the .net top domain name selection it can be interpreted as "my profiles in the net".
+The project is called "**My Profiles**" and the main instance of the project is located at http://myprofiles.net/ Because of the .net top domain name selection it can be interpreted as "my profiles in the (Inter)net".
 
 # Objective
 
