@@ -1,8 +1,8 @@
-Login
+## Login
 
-/login
+`/login`
 
-Logout
+## Logout
 
-/logout
+`/logout`
 
